@@ -1,13 +1,7 @@
 # EXP-3-PROMPT-ENGINEERING-
 
-## Aim: 
-Evaluation of 2024 Prompting Tools Across Diverse AI Platforms: 
-ChatGPT, Claude, Bard, Cohere Command, and Meta
-Experiment:
-Within a specific use case (e.g., summarizing text, answering technical questions), compare the performance, user experience, and response quality of prompting tools across these different AI platforms.
 
-## Algorithm:
-# EXP-3-PROMPT-ENGINEERING-
+
 
 ## Aim: 
 Evaluation of 2024 Prompting Tools Across Diverse AI Platforms: 
@@ -15,7 +9,6 @@ ChatGPT, Claude, Bard, Cohere Command, and Meta
 Experiment:
 Within a specific use case (e.g., summarizing text, answering technical questions), compare the performance, user experience, and response quality of prompting tools across these different AI platforms.
 
-## Algorithm:
 ## Algorithm:
 
 **Select Platforms**: ChatGPT (OpenAI), Claude (Anthropic),Gemini, Cohere Command-R, Meta Experiment (LLaMA-based).
@@ -33,16 +26,19 @@ Within a specific use case (e.g., summarizing text, answering technical question
 **Visualize Results:** Present scores in a colorful bar chart for comparison.
 ## Prompt
 🏁 Use Case: Evaluating F1 Driver Legacy
-🔹 Prompt (copy-paste to all AIs)
 
 Analyze the legacy of Lewis Hamilton in Formula One.
 
 Your response should cover:
 
 1.His major achievements (championships, records, milestones)
+
 2.His impact on the sport both on and off the track
+
 3.A comparison with other F1 legends like Michael Schumacher and Ayrton Senna
+
 4.How his driving style and consistency contributed to his success
+
 5.Criticisms or controversies and how they affect his legacy
 
 Conclude with a balanced evaluation of where he ranks among the greatest drivers in Formula One history.
